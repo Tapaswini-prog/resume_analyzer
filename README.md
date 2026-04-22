@@ -38,6 +38,50 @@ This project allows users to upload their resume (PDF) and compare it with a job
 - **Streamlit**
 - **PyPDF2**
 
+---resume_analyzer/
+│
+├── src/
+│ ├── resume_parser.py
+│ ├── job_matcher.py
+│ ├── utils.py
+│
+├── app.py
+├── requirements.txt
+├── README.md
+├── .gitignore
+
 ---
+
+## ⚙️ How to Run Locally
+
+### 1️⃣ Clone the repository
+```bash
+git clone https://github.com/Tapaswini-prog/resume_analyzer.git
+cd resume_analyzer
+Install dependencies:-
+pip install -r requirements.txt
+Run the application:-
+streamlit run app.py
+📊 How It Works
+Resume text is extracted from PDF
+Job description is taken as input
+TF-IDF vectorization is applied
+Cosine similarity calculates match score
+Skills are extracted using keyword matching
+Missing skills are identified
+📸 Example Output
+Match Score: 78%
+Skills in Resume: Python, ML, Pandas
+Missing Skills: SQL, NLP
+🔮 Future Improvements
+Add Deep Learning (BERT / LLM)
+Improve skill extraction using NLP models
+Deploy on cloud (Streamlit Cloud / AWS)
+Add resume suggestions and scoring system
+👩‍💻 Author
+
+Tapaswini Das
+B.Tech CSE (AI & ML)
+Passionate about Machine Learning, NLP & AI applications
 
 ## 📁 Project Structure
